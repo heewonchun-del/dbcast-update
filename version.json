@@ -1,0 +1,17 @@
+{
+  "version": "3.3",
+  "date": "2026-12-13",
+  "notes": "디비캐스트 3.3 — 도움말 메뉴에 \"업데이트 확인\"과 \"문제 알리기\"가 생겼습니다. 프로그램을 켜면 새 판이 있는지 스스로 확인해 사용 중인 화면 낭독기로 알려 주고, 불편한 점은 몇 줄로 적어 개발자에게 바로 보낼 수 있습니다.",
+  "notes_ko": "디비캐스트 3.3 — 도움말 메뉴에 \"업데이트 확인\"과 \"문제 알리기\"가 생겼습니다. 프로그램을 켜면 새 판이 있는지 스스로 확인해 사용 중인 화면 낭독기로 알려 주고, 불편한 점은 몇 줄로 적어 개발자에게 바로 보낼 수 있습니다.",
+  "notes_en": "DBCast 3.3 — The Help menu now has \"Check for updates\" and \"Report a problem\". When the program starts it checks for a new version by itself and your screen reader tells you, and you can send a few lines about any problem straight to the developer.",
+  "notes_de": "DBCast 3.3 — Das Hilfemenü enthält jetzt „Nach Updates suchen“ und „Problem melden“. Beim Start sucht das Programm selbst nach einer neuen Version und Ihr Screenreader meldet sie; Probleme können Sie in ein paar Zeilen direkt an den Entwickler senden.",
+  "notes_fr": "DBCast 3.3 — Le menu Aide propose « Rechercher des mises à jour » et « Signaler un problème ». Au démarrage, le programme cherche seul une nouvelle version et votre lecteur d'écran l'annonce ; vous pouvez aussi envoyer quelques lignes au développeur.",
+  "notes_es": "DBCast 3.3 — El menú Ayuda tiene ahora «Buscar actualizaciones» e «Informar de un problema». Al iniciar, el programa busca solo una versión nueva y su lector de pantalla la anuncia; también puede enviar unas líneas al desarrollador.",
+  "notes_ru": "DBCast 3.3 — В меню «Справка» появились «Проверить обновления» и «Сообщить о проблеме». При запуске программа сама проверяет наличие новой версии, и экранный диктор сообщает о ней; о неполадке можно написать разработчику в нескольких строках.",
+  "notes_zh": "DBCast 3.3 — 帮助菜单新增“检查更新”和“报告问题”。程序启动时会自动检查新版本，并通过您的屏幕阅读器提醒；遇到问题可以用几行字直接发给开发者。",
+  "notes_ja": "DBCast 3.3 — ヘルプメニューに「アップデートの確認」と「問題を知らせる」が加わりました。起動時に新しい版を自動で確認してスクリーンリーダーでお知らせし、困ったことは数行で開発者に直接送れます。",
+  "notes_ar": "DBCast 3.3 — أصبحت قائمة المساعدة تضم التحقق من التحديثات والإبلاغ عن مشكلة. يتحقق البرنامج عند بدئه من وجود إصدار جديد ويخبرك قارئ الشاشة لديك، ويمكنك إرسال بضعة أسطر عن أي مشكلة مباشرة إلى المطوّر.",
+  "url": "https://github.com/heewonchun-del/dbcast-update/releases/download/v3.3/DBCast_Setup.exe",
+  "sha256": "df7525f576499461b959eda3d654a3651ee09b59f2126f34c444d57b707443d2",
+  "reboot_required": false
+}
