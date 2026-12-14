@@ -12,8 +12,8 @@
   "notes_ja": "DBCast 3.5 — YouTube タブが加わり、YouTube の動画を音声で聴けます。録音予約は決めた時刻に放送を自動で録音し、DBCast を閉じていても Windows が代わりに起動します。韓国の地域放送131局と紹介、国ごとの州・県のまとめ、いま放送中の番組名も加わりました。どの画面でも Alt+F1 でその場所にぴったりのヘルプが開き、ヘルプの窓は常に先頭から読めます。起動も速くなりました。",
   "notes_ar": "DBCast 3.5 — تبويب YouTube جديد يتيح لك الاستماع إلى فيديوهات YouTube كصوت. يسجّل جدول التسجيل المحطة في الأوقات التي تحددها حتى لو كان DBCast مغلقًا، لأن ويندوز يشغّله نيابةً عنك. وأُضيف 131 محطة إقليمية كورية مع وصفها، وتجميع حسب الولاية أو المقاطعة لكل بلد، واسم البرنامج الجاري بثه. اضغط Alt+F1 في أي شاشة لتظهر مساعدة تناسب مكانك تمامًا، وتُقرأ نوافذ المساعدة دائمًا من الأعلى. كما أصبح التشغيل أسرع.",
   "url": "https://github.com/heewonchun-del/dbcast-update/releases/download/v3.5/DBCast_Setup_Patch.exe",
-  "sha256": "2a1738dcb42cae82350e04390ab4016d9ee4485755a86ba9f5202f3b2ca96d47",
+  "sha256": "bdf33bf782a5639572d17466f72b3b2db398d244460e4237f9ec288d51d31d28",
   "patch_url": "https://github.com/heewonchun-del/dbcast-update/releases/download/v3.5/DBCast_Setup_Patch.exe",
-  "patch_sha256": "2a1738dcb42cae82350e04390ab4016d9ee4485755a86ba9f5202f3b2ca96d47",
+  "patch_sha256": "bdf33bf782a5639572d17466f72b3b2db398d244460e4237f9ec288d51d31d28",
   "reboot_required": false
 }
